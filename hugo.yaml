@@ -1,0 +1,47 @@
+baseURL: "https://redberrypi.github.io/"
+title: "RedberryPi"
+theme: PaperMod
+
+defaultContentLanguage: en
+defaultContentLanguageInSubdir: true
+
+enableRobotsTXT: true
+
+languages:
+  en:
+    languageName: English
+    languageCode: en-US
+    weight: 1
+    title: RedberryPi
+    params:
+      homeInfoParams:
+        Title: "Engineering & Research"
+        Content: "Backend, Infrastructure, and AI Research"
+
+  ko:
+    languageName: 한국어
+    languageCode: ko-KR
+    weight: 2
+    title: RedberryPi
+    params:
+      homeInfoParams:
+        Title: "Engineering & Research"
+        Content: "백엔드, 인프라 및 AI 연구"
+
+params:
+  defaultTheme: auto
+  ShowReadingTime: true
+  ShowShareButtons: true
+  ShowCodeCopyButtons: true
+  ShowToc: true
+  ShowBreadCrumbs: true
+
+  socialIcons:
+    - name: github
+      url: "https://github.com/redberrypi"
+
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
