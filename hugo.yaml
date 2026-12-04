@@ -9,8 +9,8 @@ enableRobotsTXT: true
 
 languages:
   en:
-    languageName: English
-    languageCode: en-US
+    label: English
+    locale: en-US
     weight: 1
     title: RedberryPi
     params:
@@ -19,8 +19,8 @@ languages:
         Content: "Backend, Infrastructure, and AI Research"
 
   ko:
-    languageName: 한국어
-    languageCode: ko-KR
+    label: 한국어
+    locale: ko-KR
     weight: 2
     title: RedberryPi
     params:
