@@ -1,0 +1,5 @@
+- id: series_part
+  translation: "{{ .Series }} · {{ .Number }}편"
+
+- id: series_empty
+  translation: "아직 공개된 글이 없습니다."

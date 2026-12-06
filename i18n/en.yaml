@@ -1,0 +1,5 @@
+- id: series_part
+  translation: "{{ .Series }} · Part {{ .Number }}"
+
+- id: series_empty
+  translation: "No posts have been published in this series yet."

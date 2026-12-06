@@ -1,0 +1,4 @@
+{{- $part := .Page.Params.series_weight -}}
+{{- range first 1 (.Page.GetTerms "series") -}}
+<p><a href="{{ .RelPermalink }}">{{ i18n "series_part" (dict "Series" .LinkTitle "Number" $part) }}</a></p>
+{{- end -}}

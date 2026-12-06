@@ -7,12 +7,28 @@ defaultContentLanguageInSubdir: true
 
 enableRobotsTXT: true
 
+taxonomies:
+  category: categories
+  tag: tags
+  series: series
+
 languages:
   en:
     label: English
     locale: en-US
     weight: 1
     title: RedberryPi
+    menus:
+      main:
+        - name: "Posts"
+          pageRef: /posts
+          weight: 10
+        - name: "Categories"
+          pageRef: /categories
+          weight: 20
+        - name: "Series"
+          pageRef: /series
+          weight: 30
     params:
       homeInfoParams:
         Title: "Engineering & Research"
@@ -23,6 +39,17 @@ languages:
     locale: ko-KR
     weight: 2
     title: RedberryPi
+    menus:
+      main:
+        - name: "글 목록"
+          pageRef: /posts
+          weight: 10
+        - name: "카테고리"
+          pageRef: /categories
+          weight: 20
+        - name: "시리즈"
+          pageRef: /series
+          weight: 30
     params:
       homeInfoParams:
         Title: "Engineering & Research"

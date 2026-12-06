@@ -1,0 +1,22 @@
+{{- define "main" }}
+<header class="page-header">
+  {{ partial "breadcrumbs.html" . }}
+  <h1>{{ .Title }}</h1>
+  {{- with .Description }}
+  <div class="post-description">{{ . | markdownify }}</div>
+  {{- end }}
+</header>
+
+<div class="post-content">
+  {{ .Content }}
+  {{- with sort .RegularPages "Params.series_weight" "asc" }}
+  <ol>
+    {{- range . }}
+    <li value="{{ .Params.series_weight }}"><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>
+    {{- end }}
+  </ol>
+  {{- else }}
+  <p>{{ i18n "series_empty" }}</p>
+  {{- end }}
+</div>
+{{- end }}
